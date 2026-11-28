@@ -29,6 +29,7 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+  # 模板文件已通过 exclude 排除，无需 skip_render
 
 # Writing
 new_post_name: :title.md # File name of new posts
@@ -91,6 +92,7 @@ pagination_dir: page
 ## include:/exclude: options only apply to the 'source/' folder
 include:
 exclude:
+  - 'templates/**'
 ignore:
 
 # Extensions

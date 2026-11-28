@@ -1,3 +1,7 @@
 {
-  "cssTheme": "Zen"
+  "cssTheme": "Zen",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "hide-blog-files"
+  ]
 }

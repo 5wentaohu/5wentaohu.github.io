@@ -1,1 +1,12 @@
-{}
+{
+  "userIgnoreFilters": [
+    "node_modules/",
+    "scripts/",
+    "scaffolds/",
+    "public/",
+    "themes/",
+    "public/categories/",
+    "source/img/"
+  ],
+  "spellcheck": false
+}
